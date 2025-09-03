@@ -1,5 +1,5 @@
 locals {
-  project = "superb-runner-467300-r7" # Google Cloud Platform Project ID
+  project = "Update project ID here" # Google Cloud Platform Project ID
 }
 
 provider "google" {
